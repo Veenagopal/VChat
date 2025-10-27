@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "898630079117",
+    "project_id": "csprngauth",
+    "storage_bucket": "csprngauth.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:898630079117:android:f605c2e3f3ef95416188c4",
+        "android_client_info": {
+          "package_name": "in.edu.vemana"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBBUthpl5rEyrTKsF2oQqXPaTwBl9DkBrE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

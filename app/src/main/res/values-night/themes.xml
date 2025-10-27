@@ -1,0 +1,29 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.VChat" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowBackground">#121212</item>
+
+        <!-- Dark mode primary -->
+        <item name="colorPrimary">#FF8A65</item>               <!-- Soft orange -->
+        <item name="colorPrimaryVariant">#FF7043</item>
+        <item name="colorOnPrimary">#000000</item>
+
+        <!-- Secondary -->
+        <item name="colorSecondary">#80CBC4</item>
+        <item name="colorSecondaryVariant">#4DB6AC</item>
+        <item name="colorOnSecondary">#000000</item>
+
+        <!-- Toolbar -->
+        <item name="toolbarStyle">@style/VChatToolbar</item>
+
+        <!-- Status bar -->
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+    </style>
+
+    <style name="VChatToolbar" parent="Widget.MaterialComponents.Toolbar">
+        <item name="android:background">#FF8A65</item>
+        <item name="titleTextColor">#000000</item>
+        <item name="subtitleTextColor">#000000</item>
+    </style>
+
+</resources>

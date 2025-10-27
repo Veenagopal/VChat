@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">VChat</string>
+    <string name="base_url">https://chatserver-e1bz.onrender.com/</string>
+    <string name="chat_url">wss://chatserver-e1bz.onrender.com/ws/</string>
+
+</resources>
+
